@@ -1,0 +1,10 @@
+spring:
+  main:
+    web-application-type: none
+
+  application:
+    name: client
+
+m321:
+  websocket:
+    url: ws://localhost:8080/ws

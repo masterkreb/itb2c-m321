@@ -1,0 +1,17 @@
+package com.pritzit.benedict.itb2cm321.server.config;
+
+import jakarta.annotation.PostConstruct;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.scheduling.annotation.EnableScheduling;
+
+@Slf4j
+@Configuration
+@EnableScheduling
+public class SchedulingConfig {
+
+    @PostConstruct
+    public void printConfiguration() {
+        log.info("SchedulingConfig initialized");
+    }
+}
